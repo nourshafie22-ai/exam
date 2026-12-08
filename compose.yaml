@@ -1,0 +1,18 @@
+# compose.yaml: fill every blank (__________) using the run settings on your paper.
+# Check it with:  docker compose config
+# Start it with:  docker compose up -d --build
+
+services:
+  __________:                       # service name = the app name
+    build:
+      context: __________
+      dockerfile: __________        # the multi-stage file
+    image: __________
+    container_name: __________
+    ports:
+      - "__________"
+    environment:
+      APP_MESSAGE: __________
+    restart: __________
+    mem_limit: __________
+    cpus: __________
